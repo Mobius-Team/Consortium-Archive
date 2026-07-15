@@ -1,11 +1,11 @@
 # Overview
-Consortium is a fork of OpenSim. It is the "successor" to Mobius. 
+Consortium is a fork of OpenSim. It was the "successor" to the fork Mobius. Both have since been replaced by [NGC's fork "OpenSim-Tranquillity"](https://github.com/OpenSim-NGC/OpenSim-Tranquillity). Please use that instead; this repo is an archive.
 
 The goals for Consortium are simple, we want to:   
 - Add support for more of the features already in the viewer
 - Extend upon existing features   
 - Add new features in a non-invasive and optional way   
-- Donate features to OpenSim via the Mantis
+- Donate features to OpenSim via Mantis
 
 Consortium's current "claim to fame" is Display Name support and Experience Tools.
 
